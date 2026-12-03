@@ -19,7 +19,7 @@
 
 ---
 
-Superwhisper is voice-to-text for macOS, Windows, and iOS. Speak naturally, and your voice becomes polished text, pasted right where your cursor is. Slack, Gmail, Cursor, Notion, your terminal, anywhere. No copying, no editing pass, no friction.
+Superwhisper is voice-to-text for macOS, Windows, Linux, iOS, and Android. Speak naturally, and your voice becomes polished text, pasted right where your cursor is. Slack, Gmail, Cursor, Notion, your terminal, anywhere. No copying, no editing pass, no friction.
 
 The free tier runs three on-device Whisper models with no time limit. Pro adds faster local models, cloud transcription, Super Mode with language models from OpenAI, Anthropic, Google, and more, plus meeting recording and file transcription.
 
@@ -34,6 +34,8 @@ The free tier runs three on-device Whisper models with no time limit. Pro adds f
 | **Windows (Intel)** | [Download for Windows x64](https://fresh.superwhisper.com/download/installer/windows/x64) |
 | **Windows (ARM)** | [Download for Windows ARM](https://fresh.superwhisper.com/download/installer/windows/aarch64) |
 | **iOS** | [Download on the App Store](https://apps.apple.com/us/app/superwhisper/id6471464415) |
+| **Android** | [Get it on Google Play](https://play.google.com/store/apps/details?id=com.superultra.superwhisper) |
+| **Linux** | [Download for Linux](https://superwhisper.com/linux) |
 
 One license covers all your devices.
 
@@ -121,9 +123,9 @@ Drop in audio or video files and get reliable transcripts. Process interviews, l
 
 Use Superwhisper with Cursor, Claude Code, OpenCode, Amp, Codex, or any agentic coding app. Speak your prompts, describe bugs, dictate commit messages. Drive your entire workflow without touching the keyboard.
 
-### macOS, Windows, and iOS
+### macOS, Windows, Linux, iOS, and Android
 
-One tool across your devices. Most voice-to-text apps are macOS-only. Superwhisper runs on Mac, Windows (Intel and ARM), and iPhone, so your workflow doesn't break when you switch platforms.
+One tool across your devices. Most voice-to-text apps are macOS-only. Superwhisper runs on Mac, Windows (Intel and ARM), Linux, iPhone, and Android, so your workflow doesn't break when you switch platforms.
 
 ### Bring Your Own API Keys
 
